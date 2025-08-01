@@ -1,0 +1,157 @@
+/* === Base Reset === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+  background: radial-gradient(ellipse at top, #1b1b1b, #121212);
+  color: #ffe9d6;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 1s ease-out;
+}
+
+/* === Container === */
+.container {
+  background: rgba(30, 30, 30, 0.7);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 40px rgba(255, 140, 0, 0.1);
+  border-radius: 20px;
+  padding: 2.5rem;
+  max-width: 600px;
+  width: 100%;
+  animation: slideUp 0.8s ease-out;
+  transition: all 0.3s ease-in-out;
+}
+
+/* === Header === */
+h1 {
+  font-size: 2rem;
+  color: #ff8c00;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+p {
+  font-size: 1rem;
+  color: #ffddb0;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* === Form Styling === */
+form label {
+  display: block;
+  margin: 1.5rem 0 0.4rem;
+  font-weight: 600;
+  color: #ffdba6;
+}
+
+select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  background: #222;
+  color: #fff2e0;
+  border: 1px solid #444;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+select:focus {
+  outline: none;
+  border-color: #ff8c00;
+  box-shadow: 0 0 8px rgba(255, 140, 0, 0.4);
+}
+
+/* === Button === */
+button {
+  margin-top: 2rem;
+  padding: 0.8rem;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #ff8c00, #e67300);
+  color: #1a1a1a;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(255, 140, 0, 0.3);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: linear-gradient(145deg, #ffa94d, #ff8c00);
+  transform: translateY(-2px);
+}
+
+/* === Result Output === */
+#result {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: rgba(40, 40, 40, 0.85);
+  border-left: 4px solid #ff8c00;
+  border-radius: 12px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* === Footer === */
+.footer {
+  max-width: 600px;
+  margin-top: 2rem;
+  padding: 1.75rem;
+  background-color: rgba(25, 25, 25, 0.8);
+  color: #ffc996;
+  font-size: 0.95rem;
+  border-radius: 16px;
+  line-height: 1.5;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(255, 140, 0, 0.08);
+  animation: fadeIn 1s ease-in;
+}
+
+.footer em {
+  color: #ffaa66;
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* === Animations === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  } to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  } 
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Responsive === */
+@media (max-width: 640px) {
+  .container, .footer {
+    padding: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
+

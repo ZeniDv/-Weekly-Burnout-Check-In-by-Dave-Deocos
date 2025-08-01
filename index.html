@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly Burnout Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🌙 Weekly Burnout Check-In</h1>
+    <p>Take a breath. This isn’t a test — it’s a reflection.</p>
+    <p>How did your week feel? Let’s find out where your energy’s really at.</p>
+
+    <form id="burnoutForm">
+      <label>🧠 Mental energy: How often did you feel mentally drained?</label>
+      <select name="q1">
+        <option value="0">Rarely</option>
+        <option value="1">Sometimes</option>
+        <option value="2">Most of the week</option>
+      </select>
+
+      <label>💤 Rest: Did you sleep well and feel rested?</label>
+      <select name="q2">
+        <option value="0">Yes, mostly</option>
+        <option value="1">Somewhat</option>
+        <option value="2">Not at all</option>
+      </select>
+
+      <label>🎯 Motivation: Were you motivated to study or show up?</label>
+      <select name="q3">
+        <option value="0">Yes</option>
+        <option value="1">Neutral</option>
+        <option value="2">No, I felt stuck</option>
+      </select>
+
+      <label>🌈 Enjoyment: Did you still enjoy your hobbies or breaks?</label>
+      <select name="q4">
+        <option value="0">Yes</option>
+        <option value="1">A little less</option>
+        <option value="2">No, I felt flat</option>
+      </select>
+
+      <label>🌀 Overload: Did tasks feel heavier than usual?</label>
+      <select name="q5">
+        <option value="0">Not really</option>
+        <option value="1">At times</option>
+        <option value="2">Constantly</option>
+      </select>
+
+      <button type="button" onclick="checkBurnout()">Reflect</button>
+    </form>
+
+    <div id="result"></div>
+  </main>
+
+  <footer class="footer">
+  <p><strong>Made by Dave Deocos</strong></p>
+  <p>This tracker is my weekly ritual — a reminder that rest matters as much as effort.</p>
+  <p>If you’re tired, it doesn’t mean you’re weak. It means you’ve been strong for too long without a break.</p>
+  <p><em>Why this matters:</em> Burnout is when your mind and body run out of fuel — and you keep pushing anyway. It builds quietly over time, and by the time it shows up loud, you’re already deep in it.</p>
+  <p>This simple check-in helps you notice the early signs, so you can take action before burnout takes over. It’s not just about avoiding collapse — it’s about staying well enough to keep going for the long run.</p>
+  <p>🧡 Track with care. Rest without guilt. Repeat weekly.</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+</html>
+
